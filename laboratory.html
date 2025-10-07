@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laboratory • Elaf Institution</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Tajawal:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="lang-switch" id="langSwitch">EN | AR 🌐</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="home.html">
+        <img src="assets/logo.png" alt="Elaf logo" onerror="this.src='assets/favicon.svg'"/>
+        <span data-i18n="brand">Elaf Institution</span>
+      </a>
+      <a href="about.html" data-i18n="nav_about">About</a>
+      <a href="services.html" data-i18n="nav_services">Services</a>
+      <a href="laboratory.html" data-i18n="nav_lab">Laboratory</a>
+      <a href="vision.html" data-i18n="nav_vision">Vision &amp; Mission</a>
+      <a href="projects.html" data-i18n="nav_projects">Our Projects</a>
+      <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      <div class="spacer"></div>
+    </div>
+  </header>
+  <main>
+
+  <section class="container section reveal">
+    <h2 data-i18n="lab_title">Laboratory</h2>
+    <p class="lead" data-i18n="lab_sub">Centralized knowledge base with downloadable PDFs and useful references.</p>
+
+    <div class="cards reveal">
+      <div class="card">
+        <h3 data-i18n="scitek_title">Scitek Global Website</h3>
+        <p>Professional technology & lab solutions.</p>
+        <a class="btn btn-primary" href="https://www.scitekglobal.com/" target="_blank" rel="noopener" data-i18n="scitek_btn">Visit Site</a>
+      </div>
+    </div>
+
+    <div class="lab-grid">
+      
+      <div class="lab-card">
+        <h4>Knowledge Base KB001</h4>
+        <div class="lab-meta">PDF • sample</div>
+        <div class="badge">Laboratory</div>
+        <a class="download" href="files/KB001.pdf" download>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v10" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M8 9l4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 18h16v3H4z" fill="white"/></svg>
+          Download
+        </a>
+      </div>
+      <div class="lab-card">
+        <h4>Knowledge Base KB002</h4>
+        <div class="lab-meta">PDF • sample</div>
+        <div class="badge">Laboratory</div>
+        <a class="download" href="files/KB002.pdf" download>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v10" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M8 9l4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 18h16v3H4z" fill="white"/></svg>
+          Download
+        </a>
+      </div>
+      <div class="lab-card">
+        <h4>Knowledge Base KB003</h4>
+        <div class="lab-meta">PDF • sample</div>
+        <div class="badge">Laboratory</div>
+        <a class="download" href="files/KB003.pdf" download>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v10" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M8 9l4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 18h16v3H4z" fill="white"/></svg>
+          Download
+        </a>
+      </div>
+      <div class="lab-card">
+        <h4>Knowledge Base KB004</h4>
+        <div class="lab-meta">PDF • sample</div>
+        <div class="badge">Laboratory</div>
+        <a class="download" href="files/KB004.pdf" download>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v10" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M8 9l4 4 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 18h16v3H4z" fill="white"/></svg>
+          Download
+        </a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <div class="contact-item"><img src="assets/icons/phone.svg" alt="phone"/><div class="small">+966 50 699 0931<br/>+966 50 237 0375</div></div>
+          <div class="contact-item"><img src="assets/icons/mail.svg" alt="mail"/><div class="small">Gamalseen@gmail.com</div></div>
+          <div class="contact-item"><img src="assets/icons/loc.svg" alt="location"/><div class="small">Khalid Bin Al-Waleed St., Al-Qamariah, Taif — Saudi Arabia</div></div>
+        </div>
+        <div class="small" style="text-align:right">
+          <div data-i18n="rights_en">© 2025 Elaf Bent Yousef Ibn Hassan Al-Qurashi Institution — All Rights Reserved</div>
+          <div data-i18n="rights_ar">© ٢٠٢٥ مؤسسة إيلاف بنت يوسف بن حسن القرشي — جميع الحقوق محفوظة</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

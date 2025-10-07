@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Welcome • Elaf Institution</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Tajawal:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .welcome{min-height:100dvh; display:grid; place-items:center; text-align:center; padding:40px}
+    .welcome-card{background:rgba(255,255,255,.8); border:1px solid #efe9df; padding:28px; border-radius:16px; box-shadow:var(--shadow)}
+    .welcome h1{color:var(--brand-navy); margin:0 0 8px}
+    .welcome p{color:var(--muted); margin:0 0 18px}
+    .enter-btn{display:inline-flex; align-items:center; gap:12px; padding:12px 18px; border-radius:12px; background:linear-gradient(90deg, var(--brand-navy), var(--brand-teal)); color:#fff; text-decoration:none; font-weight:700; box-shadow:var(--shadow)}
+  </style>
+</head>
+<body>
+  <div class="lang-switch" id="langSwitch">EN | AR 🌐</div>
+  <section class="welcome">
+    <div class="welcome-card reveal visible">
+      <img src="assets/logo.png" onerror="this.src='assets/favicon.svg'" alt="Elaf logo" style="width:72px;height:72px;border-radius:12px;object-fit:contain;"/>
+      <h1 data-i18n="home_title">Elaf Bent Yousef Ibn Hassan Al-Qurashi Institution</h1>
+      <p data-i18n="home_sub">We provide reliable medical supplies and knowledge resources to empower clinics and communities.</p>
+      <a class="enter-btn" href="home.html">Enter Site / دخول الموقع</a>
+    </div>
+  </section>
+  <script src="js/i18n.js"></script>
+</body>
+</html>

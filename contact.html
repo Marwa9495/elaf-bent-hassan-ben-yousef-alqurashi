@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact • Elaf Institution</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Tajawal:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="lang-switch" id="langSwitch">EN | AR 🌐</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="home.html">
+        <img src="assets/logo.png" alt="Elaf logo" onerror="this.src='assets/favicon.svg'"/>
+        <span data-i18n="brand">Elaf Institution</span>
+      </a>
+      <a href="about.html" data-i18n="nav_about">About</a>
+      <a href="services.html" data-i18n="nav_services">Services</a>
+      <a href="laboratory.html" data-i18n="nav_lab">Laboratory</a>
+      <a href="vision.html" data-i18n="nav_vision">Vision &amp; Mission</a>
+      <a href="projects.html" data-i18n="nav_projects">Our Projects</a>
+      <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      <div class="spacer"></div>
+    </div>
+  </header>
+  <main>
+
+  <section class="container section reveal">
+    <h2 data-i18n="contact_title">Contact Us</h2>
+    <div class="grid-2">
+      <div class="card">
+        <div class="contact-item"><img src="assets/icons/phone.svg" alt="phone"/><div><strong>+966 50 699 0931</strong><br/><span class="small">Primary</span></div></div>
+        <div class="contact-item"><img src="assets/icons/phone.svg" alt="phone"/><div><strong>+966 50 237 0375</strong><br/><span class="small">Alternate</span></div></div>
+        <div class="contact-item"><img src="assets/icons/mail.svg" alt="mail"/><div><strong>Gamalseen@gmail.com</strong></div></div>
+        <div class="contact-item"><img src="assets/icons/loc.svg" alt="location"/><div><strong>Khalid Bin Al-Waleed St., Al-Qamariah</strong><br/><span class="small">Taif — Saudi Arabia</span></div></div>
+      </div>
+      <form class="card" onsubmit="event.preventDefault(); alert((localStorage.getItem('lang')||'en')==='ar' ? 'تم إرسال رسالتك. شكرًا لك!' : 'Thanks! Your message has been sent.'); this.reset();">
+        <label data-i18n="contact_name">Name</label><br/>
+        <input required style="width:100%;padding:10px;border:1px solid #e0d7ca;border-radius:10px"/><br/><br/>
+        <label data-i18n="contact_email">Email</label><br/>
+        <input type="email" required style="width:100%;padding:10px;border:1px solid #e0d7ca;border-radius:10px"/><br/><br/>
+        <label data-i18n="contact_msg">Message</label><br/>
+        <textarea required rows="5" style="width:100%;padding:10px;border:1px solid #e0d7ca;border-radius:10px"></textarea><br/><br/>
+        <button class="btn btn-primary" type="submit" data-i18n="contact_send">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <div class="contact-item"><img src="assets/icons/phone.svg" alt="phone"/><div class="small">+966 50 699 0931<br/>+966 50 237 0375</div></div>
+          <div class="contact-item"><img src="assets/icons/mail.svg" alt="mail"/><div class="small">Gamalseen@gmail.com</div></div>
+          <div class="contact-item"><img src="assets/icons/loc.svg" alt="location"/><div class="small">Khalid Bin Al-Waleed St., Al-Qamariah, Taif — Saudi Arabia</div></div>
+        </div>
+        <div class="small" style="text-align:right">
+          <div data-i18n="rights_en">© 2025 Elaf Bent Yousef Ibn Hassan Al-Qurashi Institution — All Rights Reserved</div>
+          <div data-i18n="rights_ar">© ٢٠٢٥ مؤسسة إيلاف بنت يوسف بن حسن القرشي — جميع الحقوق محفوظة</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

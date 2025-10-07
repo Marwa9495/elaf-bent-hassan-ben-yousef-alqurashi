@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services • Elaf Institution</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Tajawal:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="lang-switch" id="langSwitch">EN | AR 🌐</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="home.html">
+        <img src="assets/logo.png" alt="Elaf logo" onerror="this.src='assets/favicon.svg'"/>
+        <span data-i18n="brand">Elaf Institution</span>
+      </a>
+      <a href="about.html" data-i18n="nav_about">About</a>
+      <a href="services.html" data-i18n="nav_services">Services</a>
+      <a href="laboratory.html" data-i18n="nav_lab">Laboratory</a>
+      <a href="vision.html" data-i18n="nav_vision">Vision &amp; Mission</a>
+      <a href="projects.html" data-i18n="nav_projects">Our Projects</a>
+      <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      <div class="spacer"></div>
+    </div>
+  </header>
+  <main>
+
+  <section class="container section reveal">
+    <h2 data-i18n="services_title">Services</h2>
+    <p class="lead" data-i18n="services_p">From procurement to delivery and after-sales support.</p>
+    <div class="cards">
+      <div class="card"><h3>Procurement</h3><p>Vendor negotiation, quality checks, and compliant sourcing.</p></div>
+      <div class="card"><h3>Distribution</h3><p>Stock planning, warehousing, and optimized delivery routes.</p></div>
+      <div class="card"><h3>Consulting</h3><p>Clinic setup, SOP design, and training on safe practices.</p></div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <div class="contact-item"><img src="assets/icons/phone.svg" alt="phone"/><div class="small">+966 50 699 0931<br/>+966 50 237 0375</div></div>
+          <div class="contact-item"><img src="assets/icons/mail.svg" alt="mail"/><div class="small">Gamalseen@gmail.com</div></div>
+          <div class="contact-item"><img src="assets/icons/loc.svg" alt="location"/><div class="small">Khalid Bin Al-Waleed St., Al-Qamariah, Taif — Saudi Arabia</div></div>
+        </div>
+        <div class="small" style="text-align:right">
+          <div data-i18n="rights_en">© 2025 Elaf Bent Yousef Ibn Hassan Al-Qurashi Institution — All Rights Reserved</div>
+          <div data-i18n="rights_ar">© ٢٠٢٥ مؤسسة إيلاف بنت يوسف بن حسن القرشي — جميع الحقوق محفوظة</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>
